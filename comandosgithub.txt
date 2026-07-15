@@ -1,0 +1,1 @@
+git add: selecciona los cambios que quieres incluir en el próximo commit., git commit: guarda los cambios permitentes crerando una nueva version del codigo con un mensaje que describe esos cambios,  git push : es el comando que envia los cambios guardados en el ordenadoral repositorio  on line.
